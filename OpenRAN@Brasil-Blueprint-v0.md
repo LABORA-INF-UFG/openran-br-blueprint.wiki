@@ -1,22 +1,3 @@
- We illustrate Blueprint v0 features below.
-
-![Blueprint v0](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/blueprint_v0.png)
-
-**Features**
-- OSC's Near-RT RIC platform running as a Kubernetes cluster
-- Local Docker Registry container for pushing Docker images
-- Local Helm Chart Repository (chartmuseum) container for pushing Helm charts
-- OSC's DMS_CLI tool for managing xApps
-
-**Softwares**
-- Ubuntu Server 20.04
-- Kubernetes v1.16.0 (no sudo)
-- Helm v3.5.4
-- Docker  v20.10.21 (no sudo)
-- OSC's Near-RT RIC Release H
-- DMS_CLI v1.0.0 (xapp_onboarder)
-
-
 ## Requirements
 
 **Resources**
