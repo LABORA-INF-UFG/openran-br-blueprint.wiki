@@ -39,4 +39,4 @@ ssh openran-br@<vm_ip>
 
 ## VM validation
 
-To validate the Near-RT RIC, deploy the test xApps as described in [Deploying xApps](docs/xapp.md).
+To validate the Near-RT RIC, deploy the test xApps as described in [Deploying xApps](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/xApp-Deployment).
