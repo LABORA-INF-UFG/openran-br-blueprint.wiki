@@ -1,6 +1,6 @@
  We illustrate Blueprint v0 features below.
 
-![Blueprint v0](docs/figs/blueprint_v0.png)
+![Blueprint v0](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/blueprint_v0.png)
 
 **Features**
 - OSC's Near-RT RIC platform running as a Kubernetes cluster
