@@ -35,7 +35,7 @@
 
 Next, we show how to deploy the virtual machine using the `Virt-Manager GUI`.
 
-But, you can also follow the steps to deploy in the [Virtual Box](docs/virtual-box-deploy.md).
+But, you can also follow the steps to deploy in the [Virtual Box](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/virtual-box-deploy.md).
 
 ### 1st Step - Download the VM Image
 Download the [Virtual Machine image](https://drive.google.com/file/d/1imKhdFbmxiMEOmIIbjUADWkDAYGTh2gI/view?usp=drive_link) and unzip it.
@@ -56,17 +56,17 @@ Select the option `New Virtual Machine` under the `File` menu.
 
 Mark the option `Import existing disk image` before forwarding.
 
-![new vm](docs/figs/0-vm-install.jpg)
+![new vm](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/0-vm-install.jpg)
 
 Then, browse and select the downloaded image `BOV-0-20231215.qcow2`
 
-![choose image](docs/figs/1-vm-install.jpg)
+![choose image](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/1-vm-install.jpg)
 
 You may need to add a new `Pool` by clicking in the `+` button marked with 0 in the image above.
 
 Next, set the operating system as `Ubuntu 20.04`, and advance.
 
-![choose os](docs/figs/2-vm-install.jpg)
+![choose os](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/2-vm-install.jpg)
 
 In the next screen choose the amount of memory and vCPUs for the VM and go forward.
 
@@ -74,7 +74,7 @@ Now, name your VM and select a virtual network to connect your VM.
 
 In "Network selection", you can select the virtual network of your choice.
 
-![finish](docs/figs/5-vm-finish.jpg)
+![finish](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/5-vm-finish.jpg)
 
 ### 4th Step - Accessing the virtual machine
 
@@ -96,4 +96,4 @@ ssh openran-br@<vm_ip>
 
 ## VM validation
 
-In order to validate the Near-RT RIC, deploy the test xApps as described in [Deploying xApps](docs/xapp.md).
+In order to validate the Near-RT RIC, deploy the test xApps as described in [Deploying xApps](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/xapp.md).
