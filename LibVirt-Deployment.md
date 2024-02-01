@@ -16,7 +16,7 @@
 
 Next, we show how to deploy the virtual machine using the `Virt-Manager GUI`.
 
-But, you can also follow the steps to deploy in the [Virtual Box](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/virtual-box-deploy.md).
+But, you can also follow the steps to deploy in the [Virtual Box](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/VirtualBox-Deployment).
 
 ### 1st Step - Download the VM Image
 Download the [Virtual Machine image](https://drive.google.com/file/d/1imKhdFbmxiMEOmIIbjUADWkDAYGTh2gI/view?usp=drive_link) and unzip it.
