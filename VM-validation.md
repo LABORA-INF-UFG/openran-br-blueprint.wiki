@@ -1,1 +1,0 @@
-In order to validate the Near-RT RIC, deploy the test xApps as described in [Deploying xApps](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/xapp.md).
