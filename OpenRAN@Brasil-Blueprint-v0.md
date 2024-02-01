@@ -19,5 +19,5 @@ We illustrate Blueprint v0 features below.
 ## Get started
 
 Follow one of the guides to deploy the OpenRAN@Brasil Blueprint v0 virtual machine:
-- [Virtual Machine Manager Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/LibVirt-Deployment)
-- or [VirtualBox Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/VirtualBox-Deployment)
+- [Virtual Machine Manager Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/LibVirt-Deployment),
+- or [VirtualBox Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/VirtualBox-Deployment).
