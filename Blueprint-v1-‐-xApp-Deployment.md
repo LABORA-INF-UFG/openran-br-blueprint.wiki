@@ -27,7 +27,7 @@ We build and install two xApps that communicate with each other over the RMR lib
 
 ![xApp test](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/xapp_test.png)
 
-The reactive xApp (RMRXApp) is inside [reactive-xapp/](https://github.com/LABORA-INF-UFG/openran-br-blueprint/tree/main/blueprint_v0/xApps/reactive-xapp), while the generic xApp is in [active-xapp/](https://github.com/LABORA-INF-UFG/openran-br-blueprint/tree/main/blueprint_v0/xApps/active-xapp). You must deploy the reactive xApp **before** the active xApp. Build and install the RMRXApp executing its script:
+The reactive xApp (RMRXApp) is inside [reactive-xapp/](https://github.com/LABORA-INF-UFG/openran-br-blueprint/tree/main/blueprint_v1/xApps/reactive-xapp), while the generic xApp is in [active-xapp/](https://github.com/LABORA-INF-UFG/openran-br-blueprint/tree/main/blueprint_v1/xApps/active-xapp). You must deploy the reactive xApp **before** the active xApp. Build and install the RMRXApp executing its script:
 ```bash
 cd xApps/reactive-xapp/
 bash update_xapp.sh
