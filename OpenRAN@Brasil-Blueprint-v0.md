@@ -15,3 +15,7 @@ We illustrate Blueprint v0 features below.
 - Docker  v20.10.21 (no sudo)
 - OSC's Near-RT RIC Release H
 - DMS_CLI v1.0.0 (xapp_onboarder)
+
+## Get started
+
+
