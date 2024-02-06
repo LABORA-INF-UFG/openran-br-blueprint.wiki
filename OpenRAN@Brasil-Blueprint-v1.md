@@ -22,7 +22,7 @@ We illustrate Blueprint v1 features below.
 The OpenRAN@Brasil Blueprint v1 virtual machine requires:
 - RAM: 6 GB (recommended)
 - CPU: 2 vCPU (minimum)
-- Storage: 20 GB (recommended)
+- Storage: 30 GB (recommended)
 
 ## Get started
 
