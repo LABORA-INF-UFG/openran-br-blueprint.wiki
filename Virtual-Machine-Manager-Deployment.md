@@ -1,10 +1,5 @@
 ## Requirements
 
-**Resources**
-- RAM: 6 GB (recommended)
-- CPU: 2 vCPU (minimum)
-- Storage: 20 GB (recommended)
-
 **Packets for LibVirt installation**
 - virt-manager 
 - qemu-kvm 
@@ -16,8 +11,8 @@
 
 Next, we show how to deploy the virtual machine using the `Virt-Manager GUI`.
 
-### 1st Step - Download the VM Image
-Download the [Virtual Machine image](https://drive.google.com/file/d/1imKhdFbmxiMEOmIIbjUADWkDAYGTh2gI/view?usp=drive_link) and unzip it.
+### 1st Step - Unzip the VM Image
+Unzip the downloaded VM image:
 
 ``` bash
 unzip BOV-0-20231215.zip
@@ -72,9 +67,3 @@ To access the VM via SSH, you can use its IP address and the default user.
 ```bash
 ssh openran-br@<vm_ip>
 ```
-
-## VM validation
-
-In order to validate the Near-RT RIC, deploy the test xApps according to the choosen Blueprint version as described in:
- - [Deploying xApps in Blueprint v0](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Blueprint-v0-%E2%80%90-xApp-Deployment).
- - [Deploying xApps in Blueprint v1](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Blueprint-v1-%E2%80%90-xApp-Deployment).
