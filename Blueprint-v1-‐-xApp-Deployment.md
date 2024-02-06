@@ -8,45 +8,16 @@ git clone "https://github.com/LABORA-INF-UFG/openran-br-blueprint"
 cd openran-br-blueprint
 ```
 
-### Single xApp test
-We build and install a single xApps that loops logging its running time for each second. As it only logs messages, we call it overhead-xapp, because it can show the minimum resources every xApp developed with OSC's Python xApp framework will spend. To build and install this xApp, simply execute:
+### Check-gNB xApp test
+We build and install a Check-gNB xApp that loops logging the IDs of the connected gNBs for each second. Do this by executing:
 
 ```bash
-cd xApps/overhead-xapp/
+cd blueprint_v1/check-gnb-xapp/
 bash update_xapp.sh
 cd ../..
 ```
 
 To watch the xApp logs, execute this script:
 ```bash
-bash xApps/overhead-xapp/watch_xapp.sh
-```
-
-### Communication test
-We build and install two xApps that communicate with each other over the RMR library in the Near-RT RIC platform. We use a generic xApp (called XApp) that loops each second sending a message to a reactive xApp (called RMRXApp) that just listens to RMR messages and responds with an ack message. The figure below illustrates this test:
-
-![xApp test](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/xapp_test.png)
-
-The reactive xApp (RMRXApp) is inside [reactive-xapp/](https://github.com/LABORA-INF-UFG/openran-br-blueprint/tree/main/blueprint_v1/xApps/reactive-xapp), while the generic xApp is in [active-xapp/](https://github.com/LABORA-INF-UFG/openran-br-blueprint/tree/main/blueprint_v1/xApps/active-xapp). You must deploy the reactive xApp **before** the active xApp. Build and install the RMRXApp executing its script:
-```bash
-cd xApps/reactive-xapp/
-bash update_xapp.sh
-cd ../..
-```
-
-To watch the xApp logs, execute this script:
-```bash
-bash xApps/reactive-xapp/watch_xapp.sh
-```
-
-Then, do the same with the generic xApp for them to start communicating:
-```bash
-cd xApps/active-xapp/
-bash update_xapp.sh
-cd ../..
-```
-
-To watch the xApp logs, execute this script:
-```bash
-bash xApps/active-xapp/watch_xapp.sh
+bash blueprint_v1/check-gnb-xapp/watch_xapp.sh
 ```
