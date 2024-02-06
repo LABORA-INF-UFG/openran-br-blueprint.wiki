@@ -16,8 +16,21 @@ We illustrate Blueprint v0 features below.
 - OSC's Near-RT RIC Release H
 - DMS_CLI v1.0.0 (xapp_onboarder)
 
+## Requirements
+The OpenRAN@Brasil Blueprint v0 virtual machine requires:
+- RAM: 6 GB (recommended)
+- CPU: 2 vCPU (minimum)
+- Storage: 20 GB (recommended)
+
 ## Get started
 
-Follow one of the guides to deploy the OpenRAN@Brasil Blueprint v0 virtual machine:
+Download the desired OpenRAN@Brasil Blueprint v0 virtual machine image
+- [Virtual Machine Manager Image](https://drive.google.com/file/d/1imKhdFbmxiMEOmIIbjUADWkDAYGTh2gI/view?usp=drive_link)
+- [VirtualBox Image](https://drive.google.com/file/d/17vVi04MbaEYw-WCJUPb4mZ3NbQ2I0bik/view?usp=sharing)
+
+Install the downloaded image following its guide:
 - [Virtual Machine Manager Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Virtual-Machine-Manager-Deployment)
-- or [VirtualBox Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/VirtualBox-Deployment)
+- [VirtualBox Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/VirtualBox-Deployment)
+
+Validate the deployment by deploying xApps:
+- [Blueprint v0 - xApp Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Blueprint-v0-%E2%80%90-xApp-Deployment)
