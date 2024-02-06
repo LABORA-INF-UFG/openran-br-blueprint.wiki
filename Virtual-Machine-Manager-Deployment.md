@@ -15,10 +15,10 @@ Next, we show how to deploy the virtual machine using the `Virt-Manager GUI`.
 Unzip the downloaded VM image.
 
 ``` bash
-unzip BOV-0-20231215.zip
+unzip <download_image_zip_file>
 ```
 
-This will extract a `.qcow2` file, which is used as VM image.
+This will extract a `.qcow2` file, which is used as a VM image.
 
 ### 2nd Step - Open Virtual Machine Manager
 
