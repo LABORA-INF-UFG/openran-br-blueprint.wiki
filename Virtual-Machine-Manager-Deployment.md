@@ -12,11 +12,13 @@
 Next, we show how to deploy the virtual machine using the `Virt-Manager GUI`.
 
 ### 1st Step - Unzip the VM Image
-Unzip the downloaded VM image:
+Unzip the downloaded VM image.
 
 ``` bash
 unzip BOV-0-20231215.zip
 ```
+
+This will extract a `.qcow2` file, which is used as VM image.
 
 ### 2nd Step - Open Virtual Machine Manager
 
@@ -32,7 +34,7 @@ Mark the option `Import existing disk image` before forwarding.
 
 ![new vm](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/0-vm-install.jpg)
 
-Then, browse and select the downloaded image `BOV-0-20231215.qcow2`
+Then, browse and select the extracted `.qcow2` file.
 
 ![choose image](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/1-vm-install.jpg)
 
