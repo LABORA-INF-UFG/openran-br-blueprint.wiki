@@ -7,7 +7,7 @@ We illustrate Blueprint v1 features below.
 - Local Docker Registry container for pushing Docker images
 - Local Helm Chart Repository (chartmuseum) container for pushing Helm charts
 - OSC's DMS_CLI tool for managing xApps
-- E2 SIM: an E2 simulator representing one gNB
+- RAN simulator: a simulator for E2 nodes
 
 **Softwares**
 - Ubuntu Server 20.04
