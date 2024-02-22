@@ -25,7 +25,7 @@ If it does not show as in the following image, click in the button "Add" and loc
 
 ![VM Disk 3](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-3.png)
 
-Click `Finish` and wait for the VM to be created.
+Click `Create` and wait for the VM to be created.
 
 ### 2nd Step - Accessing the virtual machine
 
