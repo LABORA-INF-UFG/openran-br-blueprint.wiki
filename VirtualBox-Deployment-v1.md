@@ -27,6 +27,10 @@ If it does not show as in the following image, click in the button "Add" and loc
 
 Click `Create` and wait for the VM to be created.
 
+Before continuing, open the Settings of the created VM, go to Network, and make sure to use Bridged Adapter and choose a network with internet access.
+
+![VM Net](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-net.png)
+
 ### 2nd Step - Accessing the virtual machine
 
 Double-click on your VM to start it.
