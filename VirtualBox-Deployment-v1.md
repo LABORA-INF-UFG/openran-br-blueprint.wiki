@@ -2,14 +2,24 @@
 
 ### 1st Step - Create the virtual machine
 
-In VirtualBox Manager, select the option Machine/New
+To create the virtual machine, in VirtualBox Manager, select the option "Machine/New..."
 
-![VM File](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-new-vm.png)
+![New VM](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-new-vm.png)
            
 
-In the opened import window you can change the configuration of the Virtual Machine vCPU and memory resources.
+Fill all the requested information in the new popup windows as follows.
 
-![VM Import Screen](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vm_import_screen.png)
+![VM Info](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-name.png)
+
+Choose the desired amount of RAM for the Virtual Machine.
+
+![VM Info](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-ram.png)
+
+Choose the option "Use an existing virtual hard disk file", and locate the downloaded virtual disk image.
+
+![VM Disk 1](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-1.png)
+![VM Disk 2](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-2.png)
+![VM Disk 3](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-3.png)
 
 Click `Finish` and wait for the VM to be created.
 
