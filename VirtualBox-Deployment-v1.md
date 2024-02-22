@@ -18,7 +18,11 @@ Choose the desired amount of RAM for the Virtual Machine.
 Choose the option "Use an existing virtual hard disk file", and locate the downloaded virtual disk image.
 
 ![VM Disk 1](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-1.png)
+
+If it does not show as in the following image, click in the button "Add" and locate it in your file system.
+
 ![VM Disk 2](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-2.png)
+
 ![VM Disk 3](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-3.png)
 
 Click `Finish` and wait for the VM to be created.
