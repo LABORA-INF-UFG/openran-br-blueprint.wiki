@@ -59,6 +59,8 @@ To access the VM through SSH, you can use its IP address and the default user.
 ssh openran-br@<vm_ip>
 ```
 
+#### Finalize the vm disk size increase
+
 If you increased the vm disk size, consolidate the process by running the following commands:
 
 ```bash
