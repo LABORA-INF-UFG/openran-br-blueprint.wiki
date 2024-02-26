@@ -110,7 +110,7 @@ kubectl get pods -A | grep e2term
 ```
 ![VM e2term Ready](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-e2term-ready.png)
 
-When E2Tem finishes its initialization (i.e. Ready Check 1/1 - Running) as shown above. You can verify the logs of each E2Sim to see if it started with success.
+When E2Term finishes its initialization (i.e. Ready Check 1/1 - Running) as shown above. You can verify the logs of each E2Sim to see if it started with success.
 
 ```bash
 kubectl get pods -A 
