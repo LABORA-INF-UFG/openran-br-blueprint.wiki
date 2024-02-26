@@ -54,7 +54,15 @@ Inside the VM terminal, you can get its IP address by executing:
 ip a | grep eth0
 ```
 
-To access the VM via SSH, you can use its IP address and the default user.
+To access the VM through SSH, you can use its IP address and the default user.
 ```bash
 ssh openran-br@<vm_ip>
+```
+
+If you increased the vm disk size, consolidate the process by running the following commands:
+
+```bash
+sudo apt-get install cloud-guest-utils
+sudo growpart /dev/sda 3
+sudo resize2fs /dev/sda3
 ```
