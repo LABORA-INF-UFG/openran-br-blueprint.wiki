@@ -123,3 +123,11 @@ kubectl logs e2simid2-e2sim-helm-xxxxxxxxxx-zzzzz -n ricplt
 
 If all processes executed successfully, the final log entry should display "[E2AP] Received SETUP-RESPONSE-SUCCESS", as illustrated below:
 ![VM e2sim success](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-e2sim-success.png)
+
+### Next Steps
+
+If you encountered any problem, check possible solutions:
+- [Common Problem Solutions](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Common-Problem-Solutions)
+
+Validate the deployment by deploying xApps:
+- [Blueprint v1 - xApp Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Blueprint-v1-%E2%80%90-xApp-Deployment)
