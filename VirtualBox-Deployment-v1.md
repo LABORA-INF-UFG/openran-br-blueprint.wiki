@@ -63,6 +63,10 @@ If you increased the vm disk size, consolidate the process by running the follow
 
 ```bash
 sudo apt-get install cloud-guest-utils
+```
+```bash
 sudo growpart /dev/sda 3
+```
+```bash
 sudo resize2fs /dev/sda3
 ```
