@@ -59,7 +59,7 @@ To access the VM through SSH, you can use its IP address and the default user.
 ssh openran-br@<vm_ip>
 ```
 
-#### Finalize the vm disk size increase
+### 3rd Step - Finalize the vm disk size increase
 
 If you increased the vm disk size, consolidate the process by running the following commands:
 
@@ -72,3 +72,54 @@ sudo growpart /dev/sda 3
 ```bash
 sudo resize2fs /dev/sda3
 ```
+
+### 4th Step - Apply the patch
+
+Go to the patch directory in the vm.
+
+```bash
+cd openran-br-blueprint/blueprint_v1/patch/
+```
+
+To apply the patch, execute the `e2sim_update.sh` bash script.
+
+```bash
+sudo bash e2sim_update.sh
+```
+
+After finishing the patch, check if 2 pod instances of E2Sim were created using the following command.
+
+```bash
+kubectl get pods -A | grep e2sim
+```
+
+If the patch was successfully applied, you should see something similar to this:
+
+![VM e2sim](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-e2sim.png)
+
+To finish the patch process, reboot the vm.
+
+```bash
+sudo reboot
+```
+
+The initialization of E2Term must be completed before E2Sim can begin to operate. To verify the status of the E2Term, use the following command:
+
+```bash
+kubectl get pods -A | grep e2term
+```
+![VM e2term Ready](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-e2term-ready.png)
+
+When E2Tem finishes its initialization (i.e. Ready Check 1/1 - Running) as shown above. You can verify the logs of each E2Sim to see if it started with success.
+
+```bash
+kubectl get pods -A 
+```
+
+```bash
+kubectl logs e2simid1-e2sim-helm-xxxxxxxxxx-zzzzz -n ricplt
+kubectl logs e2simid2-e2sim-helm-xxxxxxxxxx-zzzzz -n ricplt
+```
+
+If all processes executed successfully, the final log entry should display "[E2AP] Received SETUP-RESPONSE-SUCCESS", as illustrated below:
+![VM e2sim success](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-e2sim-success.png)
