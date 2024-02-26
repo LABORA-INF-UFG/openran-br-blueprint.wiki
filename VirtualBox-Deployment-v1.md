@@ -31,6 +31,12 @@ Before continuing, open the Settings of the created VM, go to Network, and make 
 
 ![VM Net](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-net.png)
 
+You may need to increase the vm disk size, to achieve this, access the media management tool and adjust the disk size to a minimum of 30GB by following the steps provided below.
+
+![VM Disk 4](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-4.png)
+
+![VM Disk 5](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/vb-vm-disk-5.png)
+
 ### 2nd Step - Accessing the virtual machine
 
 Double-click on your VM to start it.
