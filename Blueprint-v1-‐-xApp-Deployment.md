@@ -65,13 +65,17 @@ The xApp loop is depicted below:
 
 When the xApp is uninstalled (by the dms_cli uninstall command), the xApp receives a SIGTERM signal, which triggers:
 - Sending a subscription deletion request to the SubMgr for each active subscription
-- Unregistering the xApp from AppMgr
+- Deregistering the xApp from AppMgr
 - Shutting down the REST server
 
 The termination routine is depicted below:
 
 ![Bouncer xApp termination](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/xapp_bouncer_termination.png)
 
+The figures representing the Bouncer xApp behaviour were constructed by consulting these references:
+- [OSC's Routing Manager Documentation](https://docs.o-ran-sc.org/projects/o-ran-sc-ric-plt-rtmgr/en/latest/api-docs.html)
+- [OSC's Subscription Manager Documentation](https://docs.o-ran-sc.org/projects/o-ran-sc-ric-plt-submgr/en/latest/user-guide.html#recommendations-for-xapps)
+- [Bouncer-RC original paper (RIC-O)](https://www.inf.ufpr.br/elias/papers/2024/RIC-O-JSAC2024.pdf)
 
 ### ASN.1
 
