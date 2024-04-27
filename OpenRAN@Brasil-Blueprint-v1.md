@@ -27,7 +27,7 @@ The OpenRAN@Brasil Blueprint v1 virtual machine requires:
 ## Get started
 
 Download the desired OpenRAN@Brasil Blueprint v1 virtual machine image:
-- [Virtual Machine Manager Image](https://drive.google.com/file/d/1uid9BVxY7XKXRXOEXdseSLT8B5ByhU5d/view?usp=sharing)
+- [Virtual Machine Manager Image](https://drive.google.com/file/d/1y1FFFsl9dbD3rSk7r-Ecb_1HObRBHh2T/view?usp=drive_link)
 - [VirtualBox Image](https://drive.google.com/file/d/1e9bMVzqACqDlIAnEsDWiCDeJ5UZL9F1h/view?usp=sharing)
 
 Install the downloaded image following the respective guide:
