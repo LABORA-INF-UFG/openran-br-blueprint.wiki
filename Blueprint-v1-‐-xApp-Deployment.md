@@ -85,7 +85,8 @@ python pycrate/tools/pycrate_asn1compile.py -i openran-br-blueprint/blueprint_v1
 ```
 
 ## Troubleshoot
-Sometimes the E2SIMs may start before the E2 Term is ready, which may cause the E2 nodes to not be registered in the SDL. If the xApp logs `"Number of gNBs: 0"`, then restart the E2SIMs with this script:
+Sometimes the E2SIMs may start before the E2 Term is ready, which may cause the E2 nodes to not be registered in the SDL. If the xApp logs `"Number of gNBs: 0"`, then restart the E2SIMs by deleting their pods, which triggers Kubernetes to deploy them again. The commands below automatize this procedure:
 ```bash
-TODO.sh
+kubectl -n ricplt delete pod $(kubectl get pods -n ricplt -o wide | grep e2simid1 | awk '{print $1}')
+kubectl -n ricplt delete pod $(kubectl get pods -n ricplt -o wide | grep e2simid2 | awk '{print $1}')
 ```
