@@ -14,7 +14,7 @@ We illustrate Blueprint v1 features below.
 - Kubernetes v1.16.0 (no sudo)
 - Helm v3.5.4
 - Docker  v20.10.21 (no sudo)
-- OSC's Near-RT RIC Release H
+- OSC's Near-RT RIC Release I
 - DMS_CLI v1.0.0 (xapp_onboarder)
 
 
