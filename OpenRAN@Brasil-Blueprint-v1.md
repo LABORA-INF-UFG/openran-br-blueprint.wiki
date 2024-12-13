@@ -34,5 +34,7 @@ Install the downloaded image following the respective guide:
 - [Virtual Machine Manager Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Virtual-Machine-Manager-Deployment)
 - [VirtualBox Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/VirtualBox-Deployment-v1)
 
+(only for images downloaded before 12 of December of 2024) Update the expired Kubernetes certificates following [this tutorial](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Common-Problem-Solutions).
+
 Validate the deployment by deploying xApps:
 - [Blueprint v1 - xApp Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Blueprint-v1-%E2%80%90-xApp-Deployment)
