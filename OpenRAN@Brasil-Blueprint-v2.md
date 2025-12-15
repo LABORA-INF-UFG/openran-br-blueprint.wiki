@@ -1,8 +1,8 @@
-# OpenRAN@Brasil Blueprint v3 – Deployment Guide
+# OpenRAN@Brasil Blueprint v2 – Deployment Guide
 
-This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v3** virtual machine and its associated components.
+This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v2** virtual machine and its associated components.
 
-After downloading and deploying the **Blueprint v3 VM image**, follow the steps below.
+After downloading and deploying the **Blueprint v2 VM image**, follow the steps below.
 
 ---
 
