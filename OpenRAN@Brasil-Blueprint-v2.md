@@ -2,6 +2,8 @@
 
 This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v2** virtual machine and its associated components.
 
+Link to blueprint image: TBD
+
 After downloading and deploying the **Blueprint v2 VM image**, follow the steps below.
 
 ---
