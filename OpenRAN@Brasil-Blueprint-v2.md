@@ -28,7 +28,7 @@ The OpenRAN@Brasil Blueprint v2 virtual machine requires:
 
 This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v2** virtual machine and its associated components.
 
-Blueprint image: [Link](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=drive_link)
+Blueprint image: [Link](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=sharing)
 
 After downloading and deploying the **Blueprint v2 VM image**, follow the steps below.
 
@@ -50,6 +50,27 @@ You can check the pod status with:
 ```bash
 kubectl get pods -n ricplt
 ```
+
+---
+
+## 2. Deploying the Nori
+Nori is a module that provides support for ns-3 to connect to the OpenRAN architecture.
+
+To prepare the environment, first build ns-3 using the configuration script:
+
+```bash
+cd ~/ns3-dev/
+```
+
+```bash
+bash config_build_ns3.sh
+```
+After the build is complete, execute the simulation scenario:
+
+```bash
+bash run_nori_sample.sh
+```
+Open a new terminal: This process will keep running in the current terminal window. Please open a new terminal tab or window to proceed with the rest of this tutorial.
 
 ---
 
@@ -102,3 +123,12 @@ If the xApp fails to detect E2 Nodes, perform a clean redeployment by following 
 3. Redeploy GUARA-ns and wait for the pod to become ready.
 
 4. Redeploy the KPM xApp as described in Sections 1 and 2.
+
+### Troubleshooting Nori
+If you encounter errors during execution, most issues can be resolved by cleaning the build files and running the scripts again:
+
+```bash
+./ns3 clean
+bash config_build_ns3.sh
+bash run_nori_sample.sh
+```
