@@ -1,8 +1,37 @@
-# OpenRAN@Brasil Blueprint v2 – Deployment Guide
+We illustrate Blueprint v0 features below.
+
+![Blueprint v0](https://github.com/LABORA-INF-UFG/openran-br-blueprint/blob/main/docs/figs/blueprint_v2.png)
+
+**Features**
+- OSC's Near-RT RIC platform running as a Kubernetes cluster
+- Local Docker Registry container for pushing Docker images
+- Local Helm Chart Repository (chartmuseum) container for pushing Helm charts
+- OSC's DMS_CLI tool for managing xApps
+- GUARA-ns and NORI simulator integrated with OSC's Near-RT RIC as E2 Nodes
+- KPM xApp collecting data from both E2 Nodes
+
+**Softwares**
+- Ubuntu Server 20.04
+- Kubernetes v1.16.0 (no sudo)
+- Helm v3.5.4
+- Docker  v20.10.21 (no sudo)
+- OSC's Near-RT RIC Release H
+- DMS_CLI v1.0.0 (xapp_onboarder)
+
+## Requirements
+The OpenRAN@Brasil Blueprint v0 virtual machine requires:
+- RAM: 6 GB (recommended)
+- CPU: 2 vCPU (minimum)
+- Storage: 20 GB (recommended)
+
+## Get started
+
+Download the desired OpenRAN@Brasil Blueprint v0 virtual machine image:
+- [Virtual Machine Manager Image](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=drive_link)
 
 This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v2** virtual machine and its associated components.
 
-Blueprint image: [Link](https://drive.google.com/file/d/1Xncrs-Fh6iLWapheeNahjoDuhh3Z__S4/view?usp=drive_link)
+Blueprint image: [Link](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=drive_link)
 
 After downloading and deploying the **Blueprint v2 VM image**, follow the steps below.
 
