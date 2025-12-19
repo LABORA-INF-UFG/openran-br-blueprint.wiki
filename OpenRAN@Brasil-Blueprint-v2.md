@@ -26,9 +26,6 @@ The OpenRAN@Brasil Blueprint v2 virtual machine requires:
 
 ## Get started
 
-Download the desired OpenRAN@Brasil Blueprint v2 virtual machine image:
-- [Virtual Machine Manager Image](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=drive_link)
-
 This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v2** virtual machine and its associated components.
 
 Blueprint image: [Link](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=drive_link)
