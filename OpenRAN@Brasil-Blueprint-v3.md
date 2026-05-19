@@ -78,7 +78,7 @@ Open a new terminal: This process will keep running in the current terminal wind
 
 ---
 
-## 2. Deploying the KPM xApp
+## 3. Deploying the KPM xApp
 
 The KPM xApp configuration files are preconfigured to connect to both E2 Nodes instantiated by **GUARA-ns**.
 
@@ -91,7 +91,7 @@ bash update_xapp.sh
 
 ---
 
-## 3. Verifying Communication Between GUARA-ns and the xApp
+## 4. Verifying Communication Between GUARA-ns and the xApp
 
 To verify that the xApp is correctly communicating with the E2 Nodes, inspect the xApp pod logs:
 
@@ -105,7 +105,7 @@ If an error occurs, the logs will typically report that **no E2 Nodes were found
 
 ---
 
-## 4. Deploying the RC xApp
+## 5. Deploying the RC xApp
 > [!NOTE]
 > Make sure the KPM xApp is running correctly before deploying RC xApp.
 
@@ -120,7 +120,7 @@ bash update_xapp.sh
 
 ---
 
-## 5. Common Issues and Troubleshooting
+## 6. Common Issues and Troubleshooting
 
 ### xApp Cannot Find Any E2 Node
 
