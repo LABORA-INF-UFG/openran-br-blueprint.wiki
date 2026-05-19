@@ -29,7 +29,7 @@ The OpenRAN@Brasil Blueprint v3 virtual machine requires:
 
 This document describes how to deploy and run the **OpenRAN@Brasil Blueprint v3** virtual machine and its associated components.
 
-Blueprint image: [Link](https://drive.google.com/file/d/18Q7CWBkVwx5TggJ3SAs7ry2xMn9Qe_ta/view?usp=sharing)
+Blueprint image: [Link](https://drive.google.com/drive/folders/1LWvco-28h-k7FNc2c35nCj4ePlJhsfag?usp=drive_link)
 
 After downloading and deploying the **Blueprint v3 VM image**, follow the steps below.
 
