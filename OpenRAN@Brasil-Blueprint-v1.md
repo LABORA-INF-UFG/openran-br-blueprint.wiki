@@ -38,3 +38,10 @@ Install the downloaded image following the respective guide:
 
 Validate the deployment by deploying xApps:
 - [Blueprint v1 - xApp Deployment](https://github.com/LABORA-INF-UFG/openran-br-blueprint/wiki/Blueprint-v1-%E2%80%90-xApp-Deployment)
+
+## VM access
+- To access the VM, use the default username and password:
+``` bash
+username: openran-br
+password: openran-br
+```
