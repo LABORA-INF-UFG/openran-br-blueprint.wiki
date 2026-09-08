@@ -132,3 +132,10 @@ If you encounter errors during execution, most issues can be resolved by cleanin
 bash config_build_ns3.sh
 bash run_nori_sample.sh
 ```
+
+## VM access
+- To access the VM, use the default username and password:
+``` bash
+username: openran-br
+password: openran-br
+```
